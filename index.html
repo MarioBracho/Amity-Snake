@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amity Snake Game</title>
+    <meta name="description" content="Zábavná hra Had s energetickými nápoji Amity Matcha">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="score">Skóre: 0</div>
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="controls">
+            Použijte šipky nebo WASD pro ovládání
+        </div>
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color red"></div>
+                <span>Červená: Zrychlení</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color green"></div>
+                <span>Zelená: Zpomalení</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color yellow"></div>
+                <span>Žlutá: +3 dílky</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="gameOver">
+        <h2>Konec hry!</h2>
+        <p id="finalScore"></p>
+        <button onclick="restartGame()">Hrát znovu</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
